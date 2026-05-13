@@ -1,0 +1,24 @@
+# Owner: Member A
+# Config for ResNet-18 baseline
+
+seed: 0
+
+model:
+  name: resnet18
+  num_classes: 100
+  pretrained: false
+
+data:
+  root: data/imagenet100
+  image_size: 224
+  num_workers: 4
+
+training:
+  epochs: 100
+  batch_size: 16
+  lr: 0.001
+  weight_decay: 0.05
+
+output:
+  log_path: results/logs/resnet18_seed0.csv
+  checkpoint_path: results/checkpoints/resnet18_best.pth

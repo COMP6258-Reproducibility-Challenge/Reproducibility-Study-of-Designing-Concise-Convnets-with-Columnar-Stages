@@ -1,0 +1,24 @@
+# Owner: Member B
+# Config for ConvNeXt-Tiny baseline
+
+seed: 0
+
+model:
+  name: convnext_tiny
+  num_classes: 100
+  pretrained: false
+
+data:
+  root: data/imagenet100
+  image_size: 224
+  num_workers: 4
+
+training:
+  epochs: 100
+  batch_size: 16
+  lr: 0.001
+  weight_decay: 0.05
+
+output:
+  log_path: results/logs/convnext_tiny_seed0.csv
+  checkpoint_path: results/checkpoints/convnext_tiny_best.pth
